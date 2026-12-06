@@ -1,4 +1,4 @@
-package com.example.pam
+package com.itera.laporkampus
 
 interface Platform {
     val name: String

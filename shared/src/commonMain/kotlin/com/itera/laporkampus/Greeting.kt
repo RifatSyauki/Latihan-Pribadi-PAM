@@ -1,4 +1,4 @@
-package com.example.pam
+package com.itera.laporkampus
 
 class Greeting {
     private val platform = getPlatform()
