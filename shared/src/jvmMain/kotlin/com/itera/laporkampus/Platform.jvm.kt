@@ -1,4 +1,4 @@
-package com.example.pam
+package com.itera.laporkampus
 
 class JVMPlatform: Platform {
     override val name: String = "Java ${System.getProperty("java.version")}"

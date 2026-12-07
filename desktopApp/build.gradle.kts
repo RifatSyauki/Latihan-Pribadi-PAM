@@ -17,11 +17,11 @@ dependencies {
 
 compose.desktop {
     application {
-        mainClass = "com.example.pam.MainKt"
+        mainClass = "com.itera.laporkampus.MainKt"
 
         nativeDistributions {
             targetFormats(TargetFormat.Dmg, TargetFormat.Msi, TargetFormat.Deb)
-            packageName = "com.example.pam"
+            packageName = "com.itera.laporkampus"
             packageVersion = "1.0.0"
         }
     }

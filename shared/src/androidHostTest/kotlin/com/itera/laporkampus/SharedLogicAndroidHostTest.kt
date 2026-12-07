@@ -1,9 +1,9 @@
-package com.example.pam
+package com.itera.laporkampus
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
 
-class SharedLogicDesktopTest {
+class SharedLogicAndroidHostTest {
 
     @Test
     fun example() {

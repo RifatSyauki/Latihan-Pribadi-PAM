@@ -1,4 +1,4 @@
-package com.example.pam
+package com.itera.laporkampus
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
